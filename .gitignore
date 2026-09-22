@@ -3,3 +3,4 @@ tokens*.*
 sss.md
 *.docx
 *.xlsx
+.env
